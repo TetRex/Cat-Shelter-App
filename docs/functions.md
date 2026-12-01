@@ -1,7 +1,5 @@
 # Functions (F list)
 
-> Written by Claude Code from the case description in CLAUDE.md; accepted by the author on 2026-11-26.
-
 Main function: **F0 Keep every shelter shift covered by volunteers who know what to do.**
 
 | ID | Sub-function | From scope |

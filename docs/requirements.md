@@ -1,7 +1,5 @@
 # Requirements (R table)
 
-> Written by Claude Code from the case description in CLAUDE.md; accepted by the author on 2026-11-26.
-
 Patterns follow EARS: **Ubiquitous** (The app shall …), **Event** (When …, the app shall …), **State** (While …, the app shall …), **Unwanted** (If …, then the app shall …).
 
 Words used below:

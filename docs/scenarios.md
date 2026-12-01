@@ -1,7 +1,5 @@
 # Personas and scenarios
 
-> Written by Claude Code from the case description in CLAUDE.md; accepted by the author on 2026-11-26.
-
 All scenarios use the demo data. TODAY is Monday 30 November 2026.
 
 ## Personas

@@ -1,7 +1,5 @@
 # Scope (Kano)
 
-> Written by Claude Code from the case description in CLAUDE.md; accepted by the author on 2026-11-26.
-
 Kano classes: **M** must-be · **P** performance (one-dimensional) · **A** attractive · **I** indifferent.
 
 ## In scope (built in the prototype)
