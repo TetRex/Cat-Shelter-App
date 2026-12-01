@@ -31,5 +31,5 @@ Kano classes: **M** must-be · **P** performance (one-dimensional) · **A** attr
 
 ## Assumptions
 
-- The Kano classes are my estimate from the personas. They are not based on a Kano survey. If your report has survey results, use those.
-- K16 is "M in a real app" but not built. You may want to describe this in the report as a limitation of the prototype.
+- The Kano classes are estimated from the personas and the case, not from a Kano survey.
+- K16 is "M in a real app" but not built. It is a limitation of the prototype.

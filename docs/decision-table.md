@@ -26,6 +26,6 @@ Each row is one UI decision. The code tags each element with `{/* UI-n → Rx */
 
 ## Assumptions
 
-- **UI-5 (details open in place)** avoids a new "Shift details" screen, because you chose only three screens. At the largest font size a closed shift stays short, so P3 can scroll the week. A separate details screen would also work, but it adds a screen.
-- **UI-9 shows a count and a list.** You could show only the list. The count gives P1 the answer to "are we covered?" in one line.
-- **UI-2 and UI-1** were built in Phase 2 before these IDs existed. Their `UI-? → TODO` tags will be replaced by UI-1 and UI-2 in Phase 3.
+- **UI-5 (details open in place)** avoids a separate "Shift details" screen, so the app keeps three screens. At the largest font size a closed shift stays short, so P3 can scroll the week.
+- **UI-9 shows a count and a list.** The count answers P1's question "are we covered?" in one line; the list shows which shifts need people.
+- **UI-1 and UI-2** were built in Phase 2, before these IDs existed, and were tagged with their IDs in Phase 3.

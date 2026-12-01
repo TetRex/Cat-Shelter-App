@@ -30,5 +30,5 @@ Words used below:
 - **R6 (decided 2026-11-26):** the case says P5 is "not yet allowed to give medication *alone*". This is read as: P5 may join a shift with a medication task only when a trained person is already on it. Shifts without a medication task are not affected. R5 (the locked task) applies as well.
 - **"Free"** is kept as the label (decided 2026-11-26).
 - **R7's window** is TODAY + 2 days (Monday to Wednesday in the demo data). The case says empty shifts are "noticed the day before", so the window has to be at least one day.
-- **Swaps** (R8, R9) are done inside the Shift list and My shifts screens, without a separate swap screen, because you chose the screens Shift list, My shifts and Cats. There is no "withdraw offer". Add it if you need it.
+- **Swaps** (R8, R9) are done inside the Shift list and My shifts screens, without a separate swap screen, so the app keeps its three screens: Shift list, My shifts and Cats. There is no "withdraw offer".
 - **Leaving a shift** without a swap is not possible. The case moves swaps into the app, but does not mention cancelling.
